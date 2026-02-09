@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+
+venv/
+
+runs/
+dataset/
+cropped_signs/
+prespective_correction/
+
+.vs/
+.vscode/
+
+Thumbs.db
